@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="930" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="916" class="">
     <defs>
         <style/>
     </defs>
@@ -25,7 +25,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="m10.41.24 4.711 2.774c.544.316.878.897.879 1.526v5.01a1.77 1.77 0 0 1-.88 1.53l-7.753 4.521-.002.001a1.769 1.769 0 0 1-1.774 0H5.59L.873 12.85A1.761 1.761 0 0 1 0 11.327V6.292c0-.304.078-.598.22-.855l.004-.005.01-.019c.15-.262.369-.486.64-.643L8.641.239a1.752 1.752 0 0 1 1.765 0l.002.001ZM9.397 1.534l-7.17 4.182 4.116 2.388a.27.27 0 0 0 .269 0l7.152-4.148-4.115-2.422a.252.252 0 0 0-.252 0Zm-7.768 10.02 4.1 2.393V9.474a1.807 1.807 0 0 1-.138-.072L1.5 7.029v4.298c0 .095.05.181.129.227Zm8.6.642 1.521-.887v-4.45l-1.521.882ZM7.365 9.402h.001c-.044.026-.09.049-.136.071v4.472l1.5-.875V8.61Zm5.885 1.032 1.115-.65h.002a.267.267 0 0 0 .133-.232V5.264l-1.25.725Z"/>
                             </svg>
-                            310 games
+                            311 games
                         </div>
                     </section>
                     <section>
@@ -126,6 +126,71 @@
                         Recently played
                     </h2>
                     <div class="medias largeable-flex-wrap">
+                        <div class="media largeable-width-half">
+                            <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCABAAEADASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAABgEDBAUHAAL/xAArEAABAwMDAwQCAwEBAAAAAAABAgMEAAURBhIhEyJRBzFBYRRxFSNSM4H/xAAbAQACAgMBAAAAAAAAAAAAAAAFBgIEAAMHAf/EACwRAAEDAwQABQIHAAAAAAAAAAECAwQAESEFEjFBFFFxgZETFSIyYaGxwfD/2gAMAwEAAhEDEQA/AApIA9q9IdUyrKad6NJ+Pk9xoj9MnFd7VJaIterSw6kuVjLn8ettKV++5Gaj3e8S7s4Fy1IKs57U4qA6nYoHB2eac6QUNyVAp+q1+FSFb9ua0IXEDhcAG7ztmm2m1uuIaaG5xRwkDzVnqay/wlxQ1z3tJWrPkir/ANNLUzN1D15Iw1DAdKj7VZerrTMiRGk2/wDuG7atafYCokkL2UMe1hH3BDA/L360FWuZGjuIMtpbree4IOCRV1qO82m8RUFiK+xJYHBWvII8UMBolWcYT5rulsUCognwKzw11hebir8liM+oLJNx5E/xT+9BSTu/s/z4p15BQpPHKgKpRJQqYqMhKupgGnrvfUNxBGs7K3X4/dIeJyAPFFbJVhPdBH5gjZcz1jzqfgE4Vwa9LCkoSUDKScKwPYUORnrm60iSlpS2lHkgVtuhdKG82OUZLRbDzW1Cj8GoPp8Mnc57VWVq7ATu8qt/QyEhyDKlrQDvyggjOQDRnrPTzN1sz7LLTaApPJSnGKpPTu3ydMabmMSh01MqUoLUOMZ4rLdR+st+auz0ezIQ3HaUdxcRu3fdDER3JLii1mlaU4tycp1o94ocmR1w5Lsd5CkKbUQEn3x5plSc5+FY5JqJL1TM1DekqloQJi+MITtC6eamR0STHkvJad/yr3NE2m1KIQoZp2jSkrQlRIv61wZbceO5ICyMBQ43fVE+kNLWuXpW9lCwqeGyVMg9yhn2FCEpajghCgvwPijn0WTHuF/U284WH2xnpqP/AG+hUFvbEhaTxQ7WmwGFFYtbINqWDLiS/TRGmYkMi5uPKSlYHcOfNbnZYrdrscJgdgbYQF5/1jmo9isUCO4qR+Elt9DiiCQKTUF+t0CYqLOc2u7Qrb+6oz5ZeJTa2Sfn+qUQ+ieUqjoIBzbv4qyfabnw3o6uW3UkcVhmg02WxS9SG8QSsK3Jb6uDk7vjNatZdTwZc1qLHbWnqEpSSfmsq1XoO+XKbPmhtasLOGm+NwzxXsGT9FC0HhVv2onpkRtTi25B2YHODzQ+nQz91twu5WmG2h9a9+MdNHwTihp6AkSFPLw4oHbv8gfNFk+TfLNp1u33OO7HhqUR3nlf1Q8iQknKSEpIxg0QLqnSXSQL8Ue06GlhawohYvi2RTip7jjZbWG9p+Qnmmobio735MZ0tPNnKSk4NMcHkHCfulyT44qhe/NOpZQpO0jBrXtAeqSg63A1EUhC+1D4GAP3Wk3ywsXwNS45aLwAUl1QBCh8Vh3pvbrXO6yppCn/AGCD8fdaTp63ohNPsKnuqIypKN57RSrK1+MzKcjOpKSns8H0rmmrxGWZJXD/AA2+PaiC22Jm0KMy5PMEo5CkJwBQNrD1LYtkl6PptXWeUOX1HcgHxirmQUP3DpvSVLW2Mhvdx/6KyTXjMBq+OfxxTtUO4D4PzUdL15idK8O2g2te54/3vW3R9PRKlWlXVfrr3/Sol3mPXdz8u6Tg8v3DSScA/qqZW3J2pwD5ruAcnn9Unt702X6FdEYjoYG1AsK//9k=" alt="" />
+                            <div class="about">
+                                <div class="name">Muse Dash</div>
+                                <div class="infos">
+                                    <div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                            <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
+                                        </svg>
+                                        Action, Casual, Indie
+                                    </div>
+                                </div>
+                                <div class="infos">
+                                    <div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                            <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
+                                        </svg>
+                                        38 hours played
+                                    </div>
+                                </div>
+                                <div class="infos">
+                                    <div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                            <path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
+                                        </svg>
+                                        Last played on 19 Dec 2026
+                                    </div>
+                                </div>
+                                <div class="achievements">
+                                    <div class="infos">
+                                        <div>
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                                <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
+                                            </svg>
+                                            39 / 39 achievements unlocked
+                                        </div>
+                                    </div>
+                                    <div class="achievement">
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAABwUGAgQI/8QAKRAAAgEDAwMEAQUAAAAAAAAAAQIDBAURACFBBhIxEyJRgXEUQmGRwf/EABgBAAIDAAAAAAAAAAAAAAAAAAMGAQQF/8QAJhEAAgIABgEDBQAAAAAAAAAAARECAwAEBSExQVEGEqEVIiNxwf/aAAwDAQACEQMRAD8AqVotFRGklLaKdu2nQs7Iu7EDck8k8DU9R9NXWW1SXGaVo6aNxG2CCQfx9jWXScVbLd6tLf6rSyZjEaHzkbn6A86RrFQSVnSFRQSMYZZa8RMWXJQ5XOR9aadU1GGl1Qk4r3QBHYiSiUN+iv7hnphfXbOVsvxsCIBIIDILA+FgrqbZVopaCpaQj9p2OoOqp1uKtSVy94fKgsPcjcEHg506dK2SW2zVj1LQypPTSqmBuAr9pzn586JrtAqV9JMowXOG/kjRsnqeW1Sy6ugOEFv5bey2RCxZtgLJOuRMQQCCSQQSu8bXS9zktt+kkhYLKHDpnw2PI+xpxjZbnbI6y1lVMrCcrjcuMbZ4YYxuCDzrmmlqBcVWroW7w+GIU+5G5BHBzq39P9X3qzIUhRmRjkqQCCfnB5/Gsj1HoX1iqF2VkBbHh8Sjyin3uPG/7AiTa9jyUUSCCX18YZoo4qe1yVjVLPTrTSFC6gEBj3HuI8nO3Ggu+LLHV29JI2VWHqAkbHO3+akb71nfLrTfpzH6UOc9qKFH9DVavF8q0pYZbvUv6NKvsV33kbfG3Lb4z8an03pF2j02yzMwZTLK4ADXQZ3L2wCc8zVZCMI/YZOZLCA3C288vH//2Q==" alt="" />
+                                        <div>
+                                            <div class="name">
+                                                <div>Hands of God</div>
+                                                <div class="unlocked">12 Mar 2026</div>
+                                            </div>
+                                            <div class="description"></div>
+                                        </div>
+                                    </div>
+                                    <div class="achievement">
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQYBBP/EACsQAAIBAwMCBQMFAAAAAAAAAAECAwQFEQAGEiExEyJBYZEHMoEUQlGhwf/EABgBAAIDAAAAAAAAAAAAAAAAAAEFAgMG/8QAJBEAAgEEAQQCAwAAAAAAAAAAAQIDABESIQQiMTJBBRNhcaH/2gAMAwEAAhEDEQA/AGtkbTaV7ha7PcBaaa2CONmjgDvUOwOXY5BJyDpGDbd7lpa2VtwzoaeralAMf3gOq8u/T7s4127IqP0tx3rMO8ZR/gOdVle0bRVNPE3DlTGtLAZ83IEH5GkHN+WbhTxwLEhXGIklFY7VWckkEkm/7rSu7xsUQ2A7fyoap21eKalnnl3O4SJGY4iJIwzDJA6hfL399Tu5rJJLX01ivlSblDXQ5WSSDiYWYZVo2Pcg4zjp6HVpHV3qbb1PuMJZ0jljHhRcZDInOQqevqCWyVzjoND7qoKyk3jYZrgaQyynw805fBCADJDdvxpshYGSHlLGGxktisYIZELWGIDArokg97etmcbmRsHNxsVu3qe4Vd23ZTW+SjjWd0hkNQHzlsqvHj7n10lTQ7jkFHK8tuQVVCaZgVclEjyeoHdj7amdpblkMtZdrJRLdILgYpiiTcXp5EOSjjuCD8jS0m4bzK0PibZbjCVaMq5VlYKV5Bv569P91XOizKuKxnoQEsyBriMKQQzgghh7A8fzRId2LJsHtVZaVoqT6e0VPcmFRSUw8J3hyRIROeJXGCRyxoX6jMW3dtkEEHk5IPuRoqu3Dfqq2VNGdvuizT+NyDHy+cPgD8f2dF7u3LO1XS3vcFKlthoA7qjOOU7ftRF7kk6XDhzDmPzZXXq++4EiN5x4rZVa5LMbaHoaAoRxGI5vobr/2Q==" alt="" />
+                                        <div>
+                                            <div class="name">
+                                                <div>THE MUSEM@STER</div>
+                                                <div class="unlocked">12 Mar 2026</div>
+                                            </div>
+                                            <div class="description"></div>
+                                        </div>
+                                    </div>
+                                    <div class="achievement">
+                                        <div>
+                                            <div class="description ellipsis">+37 others...</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                         <div class="media largeable-width-half">
                             <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCABAAEADASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAYFBwECAwT/xAAtEAABBAEDAQcDBQEAAAAAAAABAAIDBBEFEiEGIjEyQVFhcRMUIwc0QlKBof/EABkBAAMBAQEAAAAAAAAAAAAAAAADBAIFAf/EACMRAAEDBAEFAQEAAAAAAAAAAAEAAgMEERIhMRMUIkFhkfD/2gAMAwEAAhEDEQA/AKHQhCpWlg8N5GQeEzQdMtbXisWbLNrgDsHBwlxjDJloB45wnS5qdW3WrxNkEYjYAWkc5wlSOLRpVU0cb79ThePqTQa9TT47WnRv2N5kycpVxyHDwFPdSG/erS0tOhfaZIMOx5BR+t9JO0esX3pBDLjIY4ojcbeQRNGwu8CNfUqIR5+qE1SoQhCEKT07UYKkbQ+AvfnvVm9KafPq2nts0qULonHGXMBKp/ndkckeSt79JLjqdGWpqRkgryj8Ts45KlnJibnHo/3CrjneRgeAp6bS9QoadZszyQ1mRNydjdpx/io/Vbk9y5K+eaWQbjtL3EhXf1/Zz09Y0/SJXWZJG/kIOcBUK+N8Ti2RpbI3jDl5SSPkBc83Spg3LQWEIQq0lYztDXOB2k8hNHT3SU2r0hZ+7ijj3EbCOcJX7gSDnKsbQpxWo1mg7XP49lh78VTTU/XJF+FvpnSlKjqMb54nyFpHYz3pu1KerWhllcxpa2MfSjaMHd6KJkldYALnbXt/kvJc1Cavps7XljntGW5Hi+FNUgSNx/FTU0JwyjNiFLdO6rDqEMcghMMznlsjX+gUZ1RoVPVdRicWBrycF7OA4enyo/p+9NJo47AbLI8hxx3BTPbpRNsl+4njnnHuswWhu06uUiCANaJJzt3CUdZ6HkpVrFiK5E0Rt3NiIy53skw8EhwIcP8AqtGzcNz6kRdkEZyVWVgYsy48AeQD7qtjw8myKmm6Fvq0AG7HqnEzCGnCeeAEoQtzKz5TLZnb9kBjuCXMwuICZRyiJrz7TNVutdE0Hw4Wt6xHJHsABHqoKC2Axv8AXC2ntNI7PcprSg4rrdzAW5EqSrzNhiLA3APouks7XQFhLiPlRkd0bcPwiS4zbwRlYxlvit9xTY5XXeo8fUkIPlhJd4FtyQeW4lMNK0CyQ+5UDqf7x2PPlVQsLXEelyauds0bT7uv/9k=" alt="" />
                             <div class="about">
@@ -291,71 +356,6 @@
                                     <div class="achievement">
                                         <div>
                                             <div class="description ellipsis">+72 others...</div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="media largeable-width-half">
-                            <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCABAAEADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAABwgEBQYCAP/EAC4QAAEDAwMDAwMEAwEAAAAAAAECAwQABREGEiEHMUETFFEVInEkMmGRCIGhsf/EABkBAAIDAQAAAAAAAAAAAAAAAAAFAQIDBv/EACgRAAICAgEDAwMFAAAAAAAAAAECAAMEERIFEyEiMVEGFEFxgZGh8f/aAAwDAQACEQMRAD8AWe8XN+5S/WfxvwAABU6Rp2ZHsabi80oMrJ2qxxUXT0T318iRyP3rAVn4pxeoWj7S50xg25GxqWWwplHlxRFGwJZVBG4k25X5rpQWk/eMHGaZfSH+PQZtr1yvzuXEI3ojDhVALWLBj3+S2lstttqKEgjtg0AhvaRqUqd7igEjcfgV47kqIIwR/wAqTag579lTaC4NwyAO9Mo90FZ1LpGNdbav289aM+irurigkDyYai+WmwS7rbH5EVpTgZBUogdhVfDlvW+clwDLjZ7U4PQ3RMC12a5W24pSLitJQ40ocgeDSudSbWm06wnR2RtQHFbR/ujYJ1JK+Nyp09L9jfIkgnAQsE5pwrBemHtPq1hd/uaYZCIiFditPHakvZSFSmwnsVAc0z+p1i1ad0jDOSytYUWx+05T5FZX2dtC2v8AJtjV96xavkztvqRKtV4+uTHlutOnBbJOxSfCQPmrq4SOnmqGky75bHLY49yFrUAFE/isVqt5N9hQ462mU+2dKsoQAMfzUDUt6IskeysstuynjsxtGUjwRSxOp/cWIta63Okyvp/7ep7LDrWv3hFtts6Y2R5K4LCpspv7/TSvOR4ru763fvkpsN77LCin9OhXHI+cdxQp0Op5LzyFbEvEbCpQzjFaK1364tTXETobft0HAWpAIV+KLOptRcw48gvzJxvp9bakcP6m9hCZ9Z+o2X6/Dx9Ut2VStnAdbHA4pSOoV2F51VJl4KQo5IPzTE6aLLWs58KMpSo8+MkKb3cAnmlp1jHEXVFwZHAS8oD+6Z0WLanNfAM5zLpOPYaz+JWRFBExlXgKB5pidaqVK0zpm4IVuQhYSf4wmlxVkL+2ifZ9WS7jpJqzIZU44gnZxV7ByQr8yuK/C1W+CJcv3JxpRWCAjGeanRrWnUaXHm1hm4MI3pcPbHis+LgXrXIgO2x8y1I27weE/wA1xb3NQR4TkeOpPprTtKgn7gPzSLH6dfsPWNMJ22X1iixWqY8hrx+slWNb0RhSTkv+qpO75IPer2DdVzngy4QFZ24+Kz1luSIavRuEV1chslScHG41GhPy4c1UpcN1bTqzsA+fiqXYFthZmU73NaOsUUitA/jX8Qg9LIkiLqq4z57u4soyQfCfFAjWUhMvVNxeRwkvK/8AaJd211crczc0yIvoOSo4aGE4IHig2panHlOL5K1Emn1K6rAI1oThst+dzMDvZky0xRNu0eKTw6sJyKa6f0/t9jsFrFpWyiaEhxwrGc5FKk6xKtFxbUtBbdQQpOaMUfq8idao7dxQsPspCMg43ADFLuqNlKqtijZ3L4fbLcbDqS5OpYujNQfq/byi7gODb2FbVyyWzVNrTddKOhL55XGzkn8Us+qrn9WuzslGfTV2Cjk1a6A1jO0vcUOMurLWeU54plhtatamw+r8zK11Fh7ftDlbdGLebXN1BsgRGSc+oMKVj4NU9w1FZ71dG7JZS3HaYPDjnOT81hupXUyfqMpYZcUhgDJCTgZrBWOcqBdGpKiThWVc96vlWWujcD6tf3IRwXHc9o1mntDQr6xNRfXGXluNbGigYxjzSs6ttgtGo5kFHKWnFBP4zRbjdXGLZBcMJK/cKRtwo5xQdlOy75eVvKBW8+4T/dKeltluXbKGvib5gqGhUdz/2Q==" alt="" />
-                            <div class="about">
-                                <div class="name">Kingdom Rush Origins</div>
-                                <div class="infos">
-                                    <div>
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                            <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
-                                        </svg>
-                                        Indie, Strategy
-                                    </div>
-                                </div>
-                                <div class="infos">
-                                    <div>
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                            <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
-                                        </svg>
-                                        48 hours played
-                                    </div>
-                                </div>
-                                <div class="infos">
-                                    <div>
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                            <path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
-                                        </svg>
-                                        Last played on 8 Nov 2026
-                                    </div>
-                                </div>
-                                <div class="achievements">
-                                    <div class="infos">
-                                        <div>
-                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                                <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
-                                            </svg>
-                                            58 / 83 achievements unlocked
-                                        </div>
-                                    </div>
-                                    <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAABgcDBAUI/8QAKxAAAQMDAgUBCQAAAAAAAAAAAQIDBAAFERJBBhMhMWFxFRZCUWJygaGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAEEA//EABoRAAIDAQEAAAAAAAAAAAAAAAEDABESAjH/2gAMAwEAAhEDEQA/APPMSOqQ7pT23NI4tmbQ3qWB5JrRtLKuS1yykLW4lOpWNIycZPiqPfuDZEayx3YM1D7EkcpSngUhp0fDnrnI6g+DULnjnrJNSlarFwPIs7TiCW9J9KOzIqozmlXbY1bmOGrbM4LEu1hftWCNUjmOnL6CMqwD0BHcAbZ+YqYcRMoLRUkpO4INJDx35Bqs+Ti8NPJU1y1nOxzTX3tuTEJFnL5RCKQlX19ehJPbHj91K4clUZ0KT23FJY13YebAeCVfcK0ckdGyIlNzEl5uUpxpkNtqCmlEvcpQLbhwNKgB4/tGeJJLRZJZUshYyQsYKVHuPTf81lkXllprS1hIHYCjM6WqU7qVnGwoSnMbHWMz/9k=" alt="" />
-                                        <div>
-                                            <div class="name">
-                                                <div>The Art of War</div>
-                                                <div class="unlocked">18 Oct 2026</div>
-                                            </div>
-                                            <div class="description">Read all tip cards.</div>
-                                        </div>
-                                    </div>
-                                    <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABgcIAAT/xAAnEAABAwMDAwQDAAAAAAAAAAABAgMEBQYRABIxIUFRBxMVcRQygf/EABcBAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAaEQEAAwEBAQAAAAAAAAAAAAABAAIREiFB/9oADAMBAAIRAxEAPwCeYsdUh0JTx3OiyiWy5Plx4kVouyX1httHdSicDXFbEYOFAABWtQA+ycad1tUJyFItSoP7qNHjVF+HLqK1NkB8KVtwDnAwnZlQxnXNZVwm1QDWKSfaTyaOmpBoGIp9Ub3EnhxICsHxkHI84PjQfNiqjObVcdjqlI9uKTb0+RS6k1WKGivpbjU0JSVTlpOz9xwSCeBggE+NJK8qe5CkyY8lkx5DLikLaVygg8H60qtXGLAnkH7XkgICSeo86q/00t1i+JztdmU/8W1SoLbpK5BdZemJG1bxRxjnoeT1OovhyVRnQpPHcaaNm+rdw23R3qbSKn7ER0lRQptKyhRHUpJGUnVtebb8kjpkqq5fTu259X+UpM/4Kr05G8rgKbSlvAOFrbxjjIz0yOmovvSouS35D8l9UiQ8tS1uqOStRPVR+9abXxlxfuqLjmd6txKl55yeT/dC06WqU7uOdvYaB07mQuGT/9k=" alt="" />
-                                        <div>
-                                            <div class="name">
-                                                <div>Beornings</div>
-                                                <div class="unlocked">20 Jan 2024</div>
-                                            </div>
-                                            <div class="description">Have 8 or more Runed Bears in any single stage.</div>
-                                        </div>
-                                    </div>
-                                    <div class="achievement">
-                                        <div>
-                                            <div class="description ellipsis">+56 others...</div>
                                         </div>
                                     </div>
                                 </div>
